@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "skidclient-v4",
+  "version": "0.1.0",
+  "name": "SkidClient-v4",
+  "description": "SkidClient-v4 - Open-source Fabric client",
+  "authors": [
+    "SkidClient Contributors"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/clumps",
+    "sources": "https://github.com/jaredlll08/Clumps",
+    "issues": "https://github.com/jaredlll08/Clumps/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/echo/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "preLaunch": [
+      "hack.echo.client.EchoPreLaunch"
+    ],
+    "main": [
+      "hack.echo.client.Echo"
+    ]
+  },
+  "mixins": [
+    "echo.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  },
+  "accessWidener": "echo.accesswidener"
+}
